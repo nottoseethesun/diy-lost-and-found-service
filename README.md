@@ -216,7 +216,7 @@ This is the single most common way to ruin a sheet, and it is silent.
 **In the print dialog, set _Page Handling → Page Scaling_ to "None".** (In some
 dialogs the equivalent is "Actual size" or "100%".) **Never** leave it on
 **"Shrink to Printable Area"** or **"Fit to page"** — that is exactly what
-rescales the page and throws off registration. Leave *Auto Rotate and Center*
+rescales the page and throws off registration. Leave _Auto Rotate and Center_
 checked.
 
 ![Page Scaling dropdown with the three options, "None" selected](media/proper-page-set-up_one-of-two.png)
@@ -230,7 +230,7 @@ Then **proof it before committing a full sheet of real Avery film:**
 2. Hold that print against an **unprinted Avery sheet**, up to a window or
    lightbox. The printed cell outlines must sit exactly on the die-cut squares.
 
-   > Proof against an *unprinted* sheet — **not** against a print of Avery's own
+   > Proof against an _unprinted_ sheet — **not** against a print of Avery's own
    > template. Two prints from the same driver shrink by the same amount, so they
    > agree with each other while both disagree with the physical sheet. That is
    > precisely how the misregistration hides from casual checking.
